@@ -1,0 +1,24 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Local data & database files
+data/raw/**/*.csv
+data/raw/*.csv
+data/processed/**/*.csv
+data/processed/*.csv
+data/processed/**/*.db
+data/processed/*.db
+data/processed/**/*.sqlite
+data/processed/*.sqlite
+*.db
+*.sqlite
